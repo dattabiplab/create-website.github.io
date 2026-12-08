@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horizon Studio — Modern Static Website</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">Horizon<span>.</span></a>
+            <nav class="nav-links" id="navLinks">
+                <a href="#features">Features</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+                <button id="themeToggle" class="btn-icon" aria-label="Toggle Dark Mode">🌓</button>
+            </nav>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">☰</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-content">
+                <h1>Build fast, responsive websites with clean code.</h1>
+                <p>A lightweight, zero-dependency static starter template featuring semantic HTML5, modern CSS variables, and interactive JavaScript.</p>
+                <div class="hero-actions">
+                    <a href="#features" class="btn btn-primary">Explore Features</a>
+                    <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="features section">
+            <div class="container">
+                <h2 class="section-title">Core Features</h2>
+                <div class="grid-3">
+                    <div class="card">
+                        <div class="card-icon">⚡</div>
+                        <h3>Lightning Fast</h3>
+                        <p>Pure static HTML, CSS, and JS with zero build overhead and instant page loads.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">📱</div>
+                        <h3>Fully Responsive</h3>
+                        <p>Mobile-first CSS Grid and Flexbox layouts that adapt cleanly to any screen size.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">🎨</div>
+                        <h3>Theme Ready</h3>
+                        <p>Built-in light and dark mode support powered by CSS custom properties and LocalStorage.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about section alt-bg">
+            <div class="container about-grid">
+                <div>
+                    <h2>Designed for Simplicity</h2>
+                    <p>Whether you are launching a portfolio, a landing page, or documentation, this template gives you a clean, modular folder structure ready to deploy on GitHub Pages, Netlify, or Vercel.</p>
+                    <ul class="check-list">
+                        <li>Clean separation of HTML, CSS, and JS</li>
+                        <li>Accessible navigation and form controls</li>
+                        <li>Easy to customize color palette and typography</li>
+                    </ul>
+                </div>
+                <div class="about-visual">
+                    <div class="code-box">
+                        <pre><code>static-website/
+├── index.html
+├── css/
+│   └── styles.css
+├── js/
+│   └── main.js
+└── README.md</code></pre>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact section">
+            <div class="container narrow">
+                <h2 class="section-title">Contact Us</h2>
+                <form id="contactForm" class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required placeholder="Jane Doe">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required placeholder="jane@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="4" required placeholder="How can we help?"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary full-width">Send Message</button>
+                    <p id="formStatus" class="form-status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; 2026 Horizon Studio. All rights reserved.</p>
+            <a href="#">Back to top ↑</a>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
